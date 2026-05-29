@@ -1,0 +1,101 @@
+OrderID,OrderDate,CustomerName,Region,Category,Product,Quantity,UnitPrice,Sales,Profit
+O001,2025-06-17,Arun,North,Electronics,Keyboard,3,4741,14223,1422.3
+O002,2025-08-27,Sanju,North,Electronics,Mouse,8,1975,15800,1896.0
+O003,2025-01-16,Divya,North,Office Supplies,Notebook,3,3693,11079,664.74
+O004,2025-07-27,Ravi,South,Furniture,Desk,1,308,308,40.04
+O005,2025-05-13,Priya,East,Office Supplies,Pen,1,3635,3635,399.85
+O006,2025-09-14,Ravi,West,Furniture,Table,6,1986,11916,1787.4
+O007,2025-04-12,Anitha,East,Electronics,Laptop,8,4836,38688,6190.08
+O008,2025-05-01,Ravi,West,Electronics,Keyboard,2,2037,4074,570.36
+O009,2025-06-19,Arun,North,Furniture,Chair,5,3745,18725,2247.0
+O010,2025-04-10,Divya,South,Electronics,Keyboard,5,4650,23250,2092.5
+O011,2025-09-27,Anitha,East,Electronics,Keyboard,6,1800,10800,540.0
+O012,2025-03-10,Arun,West,Office Supplies,Notebook,6,4737,28422,1989.54
+O013,2025-10-25,Divya,East,Furniture,Chair,8,1220,9760,1952.0
+O014,2025-09-20,Divya,West,Electronics,Monitor,8,3397,27176,3532.88
+O015,2025-11-27,Arun,East,Furniture,Chair,2,1652,3304,429.52
+O016,2025-09-19,Priya,West,Electronics,Monitor,4,4582,18328,1832.8
+O017,2025-09-08,Kumar,South,Furniture,Chair,9,757,6813,953.82
+O018,2025-01-21,Arun,East,Furniture,Desk,6,4574,27444,2744.4
+O019,2025-06-26,Kumar,North,Office Supplies,Notebook,3,935,2805,308.55
+O020,2025-02-21,Sanju,West,Furniture,Chair,2,2692,5384,646.08
+O021,2025-07-19,Priya,North,Furniture,Table,9,794,7146,1214.82
+O022,2025-10-14,Priya,East,Office Supplies,Pen,3,3062,9186,1010.46
+O023,2025-12-30,Kumar,East,Office Supplies,Pen,8,1080,8640,1728.0
+O024,2025-03-09,Arun,East,Office Supplies,Printer Paper,1,3230,3230,613.7
+O025,2025-06-21,Arun,South,Furniture,Chair,6,3041,18246,1459.68
+O026,2025-05-25,Ravi,South,Furniture,Desk,7,2491,17437,2789.92
+O027,2025-12-29,Sanju,South,Electronics,Laptop,9,3359,30231,3023.1
+O028,2025-08-20,Arun,North,Office Supplies,Pen,6,896,5376,430.08
+O029,2025-02-02,Divya,North,Office Supplies,Pen,2,3907,7814,1328.38
+O030,2025-12-04,Rahul,South,Electronics,Mouse,3,4332,12996,1169.64
+O031,2025-02-05,Sanju,West,Electronics,Laptop,4,4841,19364,3872.8
+O032,2025-05-30,Priya,West,Electronics,Keyboard,3,1578,4734,284.04
+O033,2025-06-04,Anitha,North,Furniture,Table,1,3962,3962,237.72
+O034,2025-10-24,Rahul,North,Electronics,Laptop,8,4519,36152,2892.16
+O035,2025-04-09,Kumar,South,Furniture,Chair,10,1019,10190,1732.3
+O036,2025-09-05,Arun,North,Office Supplies,Printer Paper,1,1650,1650,198.0
+O037,2025-01-09,Kumar,East,Furniture,Chair,9,1324,11916,1549.08
+O038,2025-01-12,Rahul,East,Office Supplies,Notebook,8,583,4664,699.6
+O039,2025-05-23,Kumar,West,Furniture,Desk,9,410,3690,405.9
+O040,2025-11-06,Arun,North,Office Supplies,Printer Paper,10,329,3290,658.0
+O041,2025-11-09,Arun,North,Furniture,Table,1,906,906,108.72
+O042,2025-02-24,Divya,West,Office Supplies,Printer Paper,9,1804,16236,2760.12
+O043,2025-08-05,Arun,North,Office Supplies,Notebook,3,1532,4596,689.4
+O044,2025-05-15,Arun,West,Electronics,Mouse,6,880,5280,264.0
+O045,2025-10-19,Anitha,South,Electronics,Mouse,1,1930,1930,289.5
+O046,2025-05-30,Priya,West,Furniture,Desk,7,1826,12782,1022.56
+O047,2025-09-18,Ravi,West,Electronics,Mouse,5,3770,18850,2073.5
+O048,2025-06-27,Divya,South,Furniture,Chair,7,4233,29631,5037.27
+O049,2025-11-26,Divya,East,Furniture,Chair,10,2708,27080,3791.2
+O050,2025-03-13,Rahul,North,Electronics,Monitor,5,3568,17840,892.0
+O051,2025-03-07,Sanju,North,Furniture,Table,5,1376,6880,688.0
+O052,2025-05-21,Rahul,East,Furniture,Desk,7,2336,16352,1471.68
+O053,2025-07-21,Rahul,West,Furniture,Table,2,4372,8744,1486.48
+O054,2025-03-27,Sanju,West,Electronics,Keyboard,5,4234,21170,4234.0
+O055,2025-03-19,Anitha,West,Electronics,Keyboard,3,1690,5070,608.4
+O056,2025-03-12,Anitha,North,Furniture,Table,3,2767,8301,1162.14
+O057,2025-07-30,Arun,North,Electronics,Mouse,3,656,1968,373.92
+O058,2025-07-24,Arun,East,Office Supplies,Notebook,2,1068,2136,170.88
+O059,2025-10-16,Arun,West,Furniture,Desk,1,2033,2033,142.31
+O060,2025-09-07,Sanju,South,Furniture,Table,5,2250,11250,1125.0
+O061,2025-01-08,Sanju,West,Electronics,Laptop,2,1677,3354,503.1
+O062,2025-08-25,Divya,West,Furniture,Table,3,3420,10260,1539.0
+O063,2025-05-08,Priya,West,Furniture,Desk,5,4133,20665,2893.1
+O064,2025-11-03,Priya,West,Furniture,Desk,1,4425,4425,619.5
+O065,2025-09-23,Arun,West,Furniture,Table,10,2217,22170,3547.2
+O066,2025-10-14,Divya,East,Electronics,Mouse,4,3392,13568,1763.84
+O067,2025-11-10,Sanju,South,Office Supplies,Pen,3,1592,4776,955.2
+O068,2025-07-08,Divya,West,Furniture,Chair,2,1771,3542,672.98
+O069,2025-10-04,Priya,North,Office Supplies,Notebook,4,4350,17400,1392.0
+O070,2025-11-03,Kumar,South,Electronics,Keyboard,3,4590,13770,1514.7
+O071,2025-06-03,Sanju,South,Furniture,Desk,5,3069,15345,767.25
+O072,2025-07-19,Arun,West,Office Supplies,Notebook,5,3646,18230,1823.0
+O073,2025-03-11,Rahul,South,Electronics,Laptop,3,2290,6870,618.3
+O074,2025-02-10,Kumar,West,Furniture,Desk,2,545,1090,163.5
+O075,2025-05-17,Ravi,East,Furniture,Table,9,3985,35865,5379.75
+O076,2025-05-07,Rahul,North,Electronics,Laptop,9,630,5670,737.1
+O077,2025-05-05,Kumar,East,Furniture,Table,3,4204,12612,2144.04
+O078,2025-01-27,Arun,North,Office Supplies,Pen,7,1790,12530,1879.5
+O079,2025-09-08,Divya,East,Office Supplies,Pen,7,4083,28581,5430.39
+O080,2025-04-17,Sanju,West,Office Supplies,Printer Paper,3,2659,7977,1356.09
+O081,2025-11-25,Priya,West,Office Supplies,Pen,2,3112,6224,1244.8
+O082,2025-07-21,Sanju,West,Office Supplies,Notebook,9,2254,20286,1014.3
+O083,2025-03-24,Arun,North,Furniture,Desk,5,2725,13625,2588.75
+O084,2025-01-22,Kumar,South,Electronics,Laptop,9,4353,39177,6660.09
+O085,2025-06-10,Kumar,South,Furniture,Desk,6,4537,27222,4355.52
+O086,2025-09-08,Rahul,North,Office Supplies,Printer Paper,4,3815,15260,1831.2
+O087,2025-03-24,Arun,West,Electronics,Keyboard,7,1522,10654,2130.8
+O088,2025-02-26,Kumar,North,Office Supplies,Pen,4,3638,14552,1600.72
+O089,2025-11-05,Rahul,West,Furniture,Desk,10,2296,22960,2525.6
+O090,2025-07-26,Arun,South,Furniture,Table,3,1976,5928,948.48
+O091,2025-02-14,Anitha,North,Office Supplies,Notebook,7,3125,21875,2843.75
+O092,2025-11-08,Sanju,North,Office Supplies,Printer Paper,6,2486,14916,2983.2
+O093,2025-05-08,Ravi,West,Office Supplies,Notebook,8,4989,39912,3592.08
+O094,2025-03-21,Anitha,North,Furniture,Chair,4,2454,9816,1963.2
+O095,2025-11-21,Ravi,West,Office Supplies,Pen,6,4684,28104,5339.76
+O096,2025-12-12,Ravi,East,Furniture,Chair,9,156,1404,154.44
+O097,2025-08-02,Anitha,South,Electronics,Mouse,8,3003,24024,3603.6
+O098,2025-07-11,Sanju,South,Office Supplies,Pen,6,4480,26880,3225.6
+O099,2025-10-29,Kumar,East,Electronics,Mouse,9,4289,38601,5404.14
+O100,2025-10-21,Anitha,North,Office Supplies,Pen,5,1751,8755,1400.8
